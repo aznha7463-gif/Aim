@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu VIP</title>
+<style>
+body{
+    background:#111;
+    color:#fff;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.box{
+    width:320px;
+    background:#1b1b1b;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 20px cyan;
+}
+h2{text-align:center;color:cyan;}
+input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:cyan;
+    font-weight:bold;
+}
+.menu{display:none;margin-top:15px;}
+.item{
+    background:#333;
+    padding:10px;
+    margin:5px 0;
+    border-radius:8px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>VIP MENU</h2>
+
+<div id="login">
+<p>Nhập Mật Khẩu</p>
+<input type="password" id="pass" placeholder="Mật khẩu">
+<button onclick="check()">Đăng nhập</button>
+<p id="msg"></p>
+</div>
+
+<div class="menu" id="menu">
+<div class="item">Aimlock</div>
+<div class="item">DpiConfig</div>
+<div class="item">Sensi</div>
+<div class="item">Nhẹ tâm</div>
+<div class="item">Lock</div>
+<div class="item">Ump Trick</div>
+<div class="item">ShotBot</div>
+<div class="item">Aimlock V2</div>
+</div>
+
+</div>
+
+<script>
+function check(){
+    if(document.getElementById("pass").value==="haidang"){
+        document.getElementById("login").style.display="none";
+        document.getElementById("menu").style.display="block";
+    }else{
+        document.getElementById("msg").innerHTML="Sai mật khẩu!";
+        document.getElementById("msg").style.color="red";
+    }
+}
+</script>
+
+</body>
+</html>
